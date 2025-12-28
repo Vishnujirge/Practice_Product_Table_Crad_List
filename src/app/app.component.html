@@ -1,6 +1,32 @@
-<h1 class="bg-warning text-center text-white">
-  Machine TEST Practice : Product , Table , Card , List
-</h1>
+<div
+  style="
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 14px 20px;
+    margin: 0 0 12px 0;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #0ba6a2, #08d7d2, #5af9ff);
+    color: #fff;
+  "
+>
+  <img
+    src="./assets/image.png"
+    alt="logo"
+    style="
+      height: 70px;
+      width: auto;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    "
+  />
+
+  <span style="font-size: 22px; font-weight: 700; letter-spacing: 0.5px">
+    Machine TEST Practice : Product , Table , Card , List
+  </span>
+</div>
 
 <div class="container mt-4">
   <div class="row g-3">
@@ -10,7 +36,6 @@
           {{ p1.discountPercentage | number : "1.0-0" }}% OFF
         </span>
 
-      
         <img
           [src]="p1.thumbnail || (p1['images']?.[0]) || 'assets/no-image.png'"
           class="card-img-top product-img"
