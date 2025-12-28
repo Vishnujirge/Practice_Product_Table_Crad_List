@@ -1,1 +1,100 @@
 /* You can add global styles to this file, and also import other style files */
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background: url("./assets/pro.jpg") center / cover no-repeat fixed;
+
+  background-image: url("./assets/pro.jpg");
+  background-position: center; /* top | center | bottom | 50% 20% */
+  background-size: cover; /* cover | contain | auto */
+  background-repeat: no-repeat; /* no-repeat | repeat | repeat-x */
+  background-attachment: fixed; /* fixed | scroll */
+}
+.product-card {
+  width: 100%;
+  min-height: 270px;
+}
+
+.product-card img {
+  height: 130px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.product-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+  transition: background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  background: rgba(0, 0, 0, 0.35); /* darker on hover */
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  color: white;
+}
+
+.product-card {
+  border-radius: 18px;
+  padding: 10px;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: #fff;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* discount badge */
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #e63946;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* image */
+.product-img {
+  height: 150px;
+  object-fit: contain;
+  margin-top: 10px;
+}
+
+/* stock badge */
+.stock-badge {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.in-stock {
+  background: #eaf8ed;
+  color: #1f7a3d;
+}
+
+.low-stock {
+  background: #fff3cd;
+  color: #b7791f;
+}
+
+.text-truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
